@@ -1,0 +1,20 @@
+{
+  "agent_name": "News & Sentiment Agent",
+  "agent_id": "69995ce2746ef9435cac7db3",
+  "description": "Searches for recent news articles, press releases, and social sentiment for each watchlist stock, summarizes key stories and overall sentiment direction",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_sentiment": "string",
+    "stocks": "string",
+    "breaking_news": "string",
+    "sector_news": "string"
+  },
+  "example_response": {
+    "overall_sentiment": "sample string",
+    "stocks": "sample string",
+    "breaking_news": "sample string",
+    "sector_news": "sample string"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agent_name": "Technicals & Fundamentals Agent",
+  "agent_id": "69995ce3a63b170a3b81700f",
+  "description": "Retrieves technical indicators (RSI, MACD, moving averages, support/resistance) and fundamental data (P/E, EPS, recent earnings, revenue) for each stock",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "stocks": "string",
+    "technical_summary": "string",
+    "fundamental_summary": "string"
+  },
+  "example_response": {
+    "stocks": "sample string",
+    "technical_summary": "sample string",
+    "fundamental_summary": "sample string"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "agent_name": "Analyst Ratings Agent",
+  "agent_id": "69995ce31b86f70befdb22f8",
+  "description": "Collects latest analyst consensus ratings, price targets, recent upgrades/downgrades, and institutional activity for each watchlist stock",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "stocks": "string",
+    "recent_changes": "string",
+    "institutional_activity": "string",
+    "overall_street_sentiment": "string"
+  },
+  "example_response": {
+    "stocks": "sample string",
+    "recent_changes": "sample string",
+    "institutional_activity": "sample string",
+    "overall_street_sentiment": "sample string"
+  }
+}

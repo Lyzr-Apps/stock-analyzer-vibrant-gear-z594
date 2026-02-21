@@ -1,0 +1,73 @@
+{
+  "workflow": {
+    "name": "StockPulse Morning Stock Analysis Agent",
+    "description": "Multi-agent system that performs comprehensive daily stock analysis and delivers a morning email digest covering price data, news sentiment, technical/fundamental analysis, and analyst ratings",
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Scheduled Trigger / User Request",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Stock Analysis Coordinator",
+        "nodeCategory": "agent",
+        "agent_id": "69995d08bdf6b4ca4c1beddb",
+        "provider": "openai",
+        "model": "gpt-4.1"
+      },
+      {
+        "id": "market_price_agent",
+        "type": "Agent",
+        "label": "Market & Price Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69995ce2bdf6b4ca4c1bedcd",
+        "provider": "perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "id": "news_sentiment_agent",
+        "type": "Agent",
+        "label": "News & Sentiment Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69995ce2746ef9435cac7db3",
+        "provider": "perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "id": "technicals_fundamentals_agent",
+        "type": "Agent",
+        "label": "Technicals & Fundamentals Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69995ce3a63b170a3b81700f",
+        "provider": "perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "id": "analyst_ratings_agent",
+        "type": "Agent",
+        "label": "Analyst Ratings Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69995ce31b86f70befdb22f8",
+        "provider": "perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Email Digest Sent",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "market_price_agent" },
+      { "source": "manager_agent", "target": "news_sentiment_agent" },
+      { "source": "manager_agent", "target": "technicals_fundamentals_agent" },
+      { "source": "manager_agent", "target": "analyst_ratings_agent" },
+      { "source": "manager_agent", "target": "output_node" }
+    ]
+  }
+}

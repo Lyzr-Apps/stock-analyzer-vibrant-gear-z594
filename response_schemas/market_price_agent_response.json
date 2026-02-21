@@ -1,0 +1,20 @@
+{
+  "agent_name": "Market & Price Agent",
+  "agent_id": "69995ce2bdf6b4ca4c1bedcd",
+  "description": "Fetches latest price movements, daily/weekly performance, volume data, and broader market context (S&P 500, sector performance) for each stock in the watchlist",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_overview": "string",
+    "stocks": "string",
+    "top_mover": "string",
+    "market_context": "string"
+  },
+  "example_response": {
+    "market_overview": "sample string",
+    "stocks": "sample string",
+    "top_mover": "sample string",
+    "market_context": "sample string"
+  }
+}
